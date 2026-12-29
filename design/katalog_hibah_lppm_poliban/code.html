@@ -1,0 +1,600 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Hibah — LPPM Politeknik Negeri Banjarmasin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C97F43',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00355F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C81',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F6076',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2E4FF',
+        'light-on-secondary-container': '#0A1C30',
+        'light-tertiary': '#532800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#743B00',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FE',
+        'light-on-background': '#191C1F',
+        'light-surface': '#F9F9FE',
+        'light-surface-dim': '#D9DADF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F8',
+        'light-surface-container': '#EDEDF3',
+        'light-surface-container-high': '#E7E8ED',
+        'light-surface-container-highest': '#E2E2E7',
+        'light-on-surface': '#191C1F',
+        'light-surface-variant': '#DEE2ED',
+        'light-on-surface-variant': '#42474F',
+        'light-outline': '#727780',
+        'light-outline-variant': '#C2C7D1',
+        'light-inverse-surface': '#2E3034',
+        'light-inverse-on-surface': '#F0F0F5',
+        'light-inverse-primary': '#A0C9FF',
+        'dark-primary': '#A0C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0F4C81',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#B6C8E2',
+        'dark-on-secondary': '#203146',
+        'dark-secondary-container': '#37485E',
+        'dark-on-secondary-container': '#D2E4FF',
+        'dark-tertiary': '#FFB780',
+        'dark-on-tertiary': '#4E2600',
+        'dark-tertiary-container': '#743B00',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111317',
+        'dark-on-background': '#E2E2E7',
+        'dark-surface': '#111317',
+        'dark-surface-dim': '#111317',
+        'dark-surface-bright': '#37393D',
+        'dark-surface-container-lowest': '#0C0E12',
+        'dark-surface-container-low': '#191C1F',
+        'dark-surface-container': '#1D2023',
+        'dark-surface-container-high': '#282A2E',
+        'dark-surface-container-highest': '#333539',
+        'dark-on-surface': '#E2E2E7',
+        'dark-surface-variant': '#42474F',
+        'dark-on-surface-variant': '#C2C7D1',
+        'dark-outline': '#8C919A',
+        'dark-outline-variant': '#42474F',
+        'dark-inverse-surface': '#E2E2E7',
+        'dark-inverse-on-surface': '#2E3034',
+        'dark-inverse-primary': '#2D6197',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../landing-page/LandingPage.html" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">LPPM POLIBAN</span>
+          <span class="font-label text-label-md text-light-on-surface-variant leading-tight hidden sm:block" data-design-text-token="label-md">Politeknik Negeri Banjarmasin</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../landing-page/LandingPage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Beranda</a>
+        <a href="KatalogHibah.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Katalog Hibah</a>
+        <a href="../landing-page/LandingPage.html#program-studi" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Program Studi</a>
+        <a href="../landing-page/LandingPage.html#fasilitas" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Fasilitas</a>
+        <a href="../landing-page/LandingPage.html#berita" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Berita</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../admin-dashboard/DashboardAdmin.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+          <span data-design-text-token="label-lg">Portal Admin</span>
+        </a>
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-4 py-4">
+      <nav aria-label="Navigasi Seluler" class="flex flex-col gap-gutter-sm">
+        <a href="../landing-page/LandingPage.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Beranda</a>
+        <a href="KatalogHibah.html" class="px-3 py-2 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg" data-design-text-token="label-lg">Katalog Hibah</a>
+        <a href="../landing-page/LandingPage.html#program-studi" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Program Studi</a>
+        <a href="../landing-page/LandingPage.html#fasilitas" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Fasilitas</a>
+        <a href="../landing-page/LandingPage.html#berita" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Berita</a>
+        <a href="../admin-dashboard/DashboardAdmin.html" class="mt-2 px-3 py-2 rounded border border-light-outline-variant text-light-primary font-label text-label-lg text-center" data-design-text-token="label-lg">Portal Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-gutter-xl flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-light-primary uppercase tracking-wider" data-design-text-token="label-md">Direktori Pendanaan</span>
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+          Katalog Skema Hibah Penelitian &amp; Pengabdian
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Telusuri skema pendanaan internal Poliban dan hibah kompetitif nasional berdasarkan kategori, tahun anggaran, serta status pendaftaran.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Toolbar & Grants Grid -->
+    <section class="py-gutter-xl bg-light-surface">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-gutter-lg">
+
+        <!-- Filter Bar -->
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+            <div class="md:col-span-5">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Cari Skema atau Kata Kunci</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+                  <input id="filter-search" type="search" placeholder="Contoh: Vokasi, Lahan Basah, UMKM..." class="w-full pl-10 pr-3.5 py-2.5 rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+              </label>
+            </div>
+
+            <div class="md:col-span-3">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Kategori Skema</span>
+                <select id="filter-skema" class="w-full px-3.5 py-2.5 rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="all">Semua Skema</option>
+                  <option value="Penelitian Terapan">Penelitian Terapan</option>
+                  <option value="Penelitian Pemula">Penelitian Pemula</option>
+                  <option value="Pengabdian Masyarakat">Pengabdian Masyarakat</option>
+                  <option value="Inovasi Vokasi">Inovasi Vokasi</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="md:col-span-2">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Tahun Anggaran</span>
+                <select id="filter-tahun" class="w-full px-3.5 py-2.5 rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="all">Semua Tahun</option>
+                  <option value="2026">2026</option>
+                  <option value="2025">2025</option>
+                  <option value="2024">2024</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="md:col-span-2">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Status</span>
+                <select id="filter-status" class="w-full px-3.5 py-2.5 rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="all">Semua Status</option>
+                  <option value="Dibuka">Dibuka</option>
+                  <option value="Segera Ditutup">Segera Ditutup</option>
+                  <option value="Ditutup">Ditutup</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span id="result-count" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Menampilkan 6 skema hibah</span>
+            <button id="reset-filters" type="button" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">Atur Ulang Filter</button>
+          </div>
+        </div>
+
+        <!-- Grants Grid -->
+        <div id="grants-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <!-- Grant Card 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Penelitian Terapan" data-tahun="2026" data-status="Dibuka" data-title="Penelitian Terapan Vokasi Unggulan Lahan Basah" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">HIBAH-PT-2026</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Dibuka</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Penelitian Terapan Vokasi Unggulan Lahan Basah</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Pendanaan riset terapan berbasis kebutuhan industri Kalimantan Selatan dengan luaran wajib prototipe siap uji dan paten sederhana.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Penelitian Terapan</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Batas: 30 Apr 2026</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 75.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Grant Card 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Pengabdian Masyarakat" data-tahun="2026" data-status="Segera Ditutup" data-title="Pemberdayaan UMKM &amp; Desa Binaan Berbasis Teknologi Tepat Guna" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">PKM-TTG-2026</span>
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-warning-container text-on-warning-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Segera Ditutup</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Pemberdayaan UMKM &amp; Desa Binaan Berbasis Teknologi Tepat Guna</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Program penerapan alat produksi, digitalisasi pembukuan, dan peningkatan kapasitas mitra pengrajin sasirangan serta olahan pangan lokal.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Pengabdian Masyarakat</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Batas: 05 Apr 2026</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 35.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Grant Card 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Penelitian Pemula" data-tahun="2026" data-status="Dibuka" data-title="Hibah Penelitian Dosen Pemula Politeknik Negeri Banjarmasin" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">HIBAH-PDP-2026</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Dibuka</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Hibah Penelitian Dosen Pemula Politeknik Negeri Banjarmasin</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Skema pembinaan kapasitas riset bagi dosen muda bergelar magister untuk menghasilkan publikasi ilmiah terakreditasi SINTA.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Penelitian Pemula</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Batas: 15 Mei 2026</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 25.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Grant Card 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Inovasi Vokasi" data-tahun="2026" data-status="Dibuka" data-title="Hilirisasi Prototipe &amp; Matching Fund DUDI" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">INV-DUDI-2026</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Dibuka</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Hilirisasi Prototipe &amp; Matching Fund DUDI</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Pendanaan bersama dunia usaha dan industri untuk komersialisasi produk inovasi dosen serta inkubasi unit bisnis kampus.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Inovasi Vokasi</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Batas: 20 Mei 2026</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 120.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Grant Card 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Penelitian Terapan" data-tahun="2025" data-status="Ditutup" data-title="Riset Unggulan Energi Terbarukan &amp; Elektrifikasi" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">HIBAH-EBT-2025</span>
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Ditutup</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Riset Unggulan Energi Terbarukan &amp; Elektrifikasi</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Skema tahun anggaran 2025 untuk pengembangan mikrogrid surya dan sistem efisiensi daya bagi kawasan pesisir Kalimantan.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Penelitian Terapan</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Tutup: 15 Apr 2025</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 65.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Grant Card 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-skema="Pengabdian Masyarakat" data-tahun="2024" data-status="Ditutup" data-title="Kemitraan Masyarakat Pengelolaan Air Bersih Rawa" class="grant-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">PKM-AIR-2024</span>
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Ditutup</span>
+                </span>
+              </header>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Kemitraan Masyarakat Pengelolaan Air Bersih Rawa</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Implementasi unit filtrasi air gambut skala rumah tangga dan pelatihan pemeliharaan instalasi bagi warga desa bantaran sungai.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-2.5 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Pengabdian Masyarakat</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Tutup: 20 Mei 2024</span>
+              </div>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 30.000.000</span>
+              <a href="../grants-detail/DetailHibah.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" hidden class="p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tidak Ada Skema Hibah yang Cocok</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+            Coba ubah kata kunci pencarian atau atur ulang filter skema, tahun anggaran, dan status pendaftaran.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+          </div>
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">LPPM Politeknik Negeri Banjarmasin</span>
+        </div>
+        <p class="font-body text-body-md opacity-85 max-w-prose" data-design-text-token="body-md">
+          Jl. Brigjen H. Hasan Basri, Komp. Kampus UNLAM Kayutangi, Banjarmasin Utara, Kalimantan Selatan 70123.
+        </p>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Navigasi Portal</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-md opacity-90">
+          <li><a href="../landing-page/LandingPage.html" class="hover:underline" data-design-text-token="body-md">Beranda LPPM</a></li>
+          <li><a href="KatalogHibah.html" class="hover:underline" data-design-text-token="body-md">Katalog Hibah 2026</a></li>
+          <li><a href="../admin-dashboard/DashboardAdmin.html" class="hover:underline" data-design-text-token="body-md">Dashboard Admin/Editor</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg uppercase tracking-wider" data-design-text-token="label-lg">Layanan &amp; Kontak</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-md opacity-90">
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="body-md">lppm@poliban.ac.id</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="body-md">(0511) 3305052</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+            <span data-design-text-token="body-md">Senin–Jumat, 08.00–16.00 WITA</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-light-outline py-gutter-md">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 font-body text-body-md opacity-80">
+        <span data-design-text-token="body-md">© 2026 LPPM Politeknik Negeri Banjarmasin. Hak Cipta Dilindungi.</span>
+        <span data-design-text-token="body-md">Portal Akademik Resmi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const searchInput = document.getElementById('filter-search');
+      const skemaSelect = document.getElementById('filter-skema');
+      const tahunSelect = document.getElementById('filter-tahun');
+      const statusSelect = document.getElementById('filter-status');
+      const resetBtn = document.getElementById('reset-filters');
+      const cards = Array.from(document.querySelectorAll('.grant-card'));
+      const countEl = document.getElementById('result-count');
+      const emptyEl = document.getElementById('empty-state');
+
+      function applyFilters() {
+        const q = (searchInput.value || '').toLowerCase().trim();
+        const skema = skemaSelect.value;
+        const tahun = tahunSelect.value;
+        const status = statusSelect.value;
+        let visible = 0;
+
+        cards.forEach(function (card) {
+          const title = (card.getAttribute('data-title') || '').toLowerCase();
+          const cSkema = card.getAttribute('data-skema');
+          const cTahun = card.getAttribute('data-tahun');
+          const cStatus = card.getAttribute('data-status');
+          const text = card.textContent.toLowerCase();
+
+          const matchQ = !q || title.includes(q) || text.includes(q);
+          const matchSkema = skema === 'all' || cSkema === skema;
+          const matchTahun = tahun === 'all' || cTahun === tahun;
+          const matchStatus = status === 'all' || cStatus === status;
+
+          if (matchQ && matchSkema && matchTahun && matchStatus) {
+            card.removeAttribute('hidden');
+            visible++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        countEl.textContent = 'Menampilkan ' + visible + ' skema hibah';
+        if (visible === 0) {
+          emptyEl.removeAttribute('hidden');
+        } else {
+          emptyEl.setAttribute('hidden', '');
+        }
+      }
+
+      [searchInput, skemaSelect, tahunSelect, statusSelect].forEach(function (el) {
+        if (el) el.addEventListener('input', applyFilters);
+        if (el) el.addEventListener('change', applyFilters);
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          skemaSelect.value = 'all';
+          tahunSelect.value = 'all';
+          statusSelect.value = 'all';
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

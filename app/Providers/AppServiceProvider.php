@@ -2,6 +2,10 @@
 
 namespace App\Providers;
 
+use App\Models\Grant;
+use App\Models\User;
+use App\Policies\GrantPolicy;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,6 +23,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        Gate::define('manage-users', fn (User $user): bool => $user->isAdmin());
+        Gate::define('manage-content', fn (User $user): bool => $user->isAdmin() || $user->isEditor());
+
+        Gate::policy(Grant::class, GrantPolicy::class);
     }
 }

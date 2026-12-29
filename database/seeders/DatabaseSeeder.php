@@ -15,11 +15,17 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+        $this->call([
+            GrantCategorySeeder::class,
+            GrantSeeder::class,
+            PostSeeder::class,
+            InstitutionProfileSeeder::class,
         ]);
+
+        // Akun dibuat melalui factory tanpa kredensial tetap di repositori.
+        if (User::count() === 0) {
+            User::factory()->admin()->create();
+            User::factory()->editor()->create();
+        }
     }
 }
