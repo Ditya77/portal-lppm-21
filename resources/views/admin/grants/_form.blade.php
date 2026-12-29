@@ -9,88 +9,100 @@
     $summary = old('summary', $grant->summary ?? '');
     $thumbnailUrl = old('thumbnail_url', $grant->thumbnail_url ?? '');
     $publishedAt = old('published_at', isset($grant->published_at) ? $grant->published_at->format('Y-m-d\TH:i') : '');
+
+    $inputClass = 'w-full px-3.5 py-2 rounded border bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary';
+    $labelClass = 'flex flex-col gap-1.5';
+    $labelTextClass = 'font-label text-label-md text-light-on-surface';
 @endphp
 
-<div class="grid gap-6 md:grid-cols-2">
-    <div>
-        <label for="title" class="mb-1 block text-sm font-bold">Judul skema hibah</label>
-        <input id="title" name="title" type="text" required maxlength="255" value="{{ $title }}"
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-        @error('title') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
+<div class="flex flex-col gap-gutter-md">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Nama Skema Hibah</span>
+            <input id="title" name="title" type="text" required maxlength="255" value="{{ $title }}" placeholder="Contoh: Penelitian Terapan Vokasi Unggulan"
+                class="{{ $inputClass }} {{ $errors->has('title') ? 'border-light-error' : 'border-light-outline' }}">
+            @error('title') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
+
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Slug (opsional, unik)</span>
+            <input id="slug" name="slug" type="text" maxlength="255" value="{{ $slug }}" placeholder="Dibuat otomatis dari judul"
+                class="{{ $inputClass }} font-mono text-mono-md {{ $errors->has('slug') ? 'border-light-error' : 'border-light-outline' }}">
+            @error('slug') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
     </div>
 
-    <div>
-        <label for="slug" class="mb-1 block text-sm font-bold">Slug (opsional, unik)</label>
-        <input id="slug" name="slug" type="text" maxlength="255" value="{{ $slug }}" placeholder="Dibuat otomatis dari judul"
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-        @error('slug') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Kategori Skema</span>
+            <select id="category_id" name="category_id" required
+                class="{{ $inputClass }} {{ $errors->has('category_id') ? 'border-light-error' : 'border-light-outline' }}">
+                <option value="">Pilih kategori</option>
+                @foreach ($categories as $category)
+                    <option value="{{ $category->id }}" @selected((string) $categoryId === (string) $category->id)>{{ $category->name }}</option>
+                @endforeach
+            </select>
+            @error('category_id') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
+
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Jenis Hibah</span>
+            <select id="type" name="type" required
+                class="{{ $inputClass }} {{ $errors->has('type') ? 'border-light-error' : 'border-light-outline' }}">
+                <option value="penelitian" @selected($type === 'penelitian')>Penelitian</option>
+                <option value="pengabdian" @selected($type === 'pengabdian')>Pengabdian</option>
+            </select>
+            @error('type') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
     </div>
 
-    <div>
-        <label for="category_id" class="mb-1 block text-sm font-bold">Kategori</label>
-        <select id="category_id" name="category_id" required
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-            <option value="">Pilih kategori</option>
-            @foreach ($categories as $category)
-                <option value="{{ $category->id }}" @selected((string) $categoryId === (string) $category->id)>{{ $category->name }}</option>
-            @endforeach
-        </select>
-        @error('category_id') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Tahun Anggaran</span>
+            <input id="year" name="year" type="number" required min="2000" max="2100" value="{{ $year }}"
+                class="{{ $inputClass }} tabular-nums {{ $errors->has('year') ? 'border-light-error' : 'border-light-outline' }}">
+            @error('year') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
+
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Kuota Proposal (opsional)</span>
+            <input id="quota" name="quota" type="number" min="0" max="10000" value="{{ $quota }}"
+                class="{{ $inputClass }} tabular-nums {{ $errors->has('quota') ? 'border-light-error' : 'border-light-outline' }}">
+            @error('quota') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
     </div>
 
-    <div>
-        <label for="type" class="mb-1 block text-sm font-bold">Jenis</label>
-        <select id="type" name="type" required
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-            <option value="penelitian" @selected($type === 'penelitian')>Penelitian</option>
-            <option value="pengabdian" @selected($type === 'pengabdian')>Pengabdian</option>
-        </select>
-        @error('type') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Status Pendaftaran</span>
+            <select id="status" name="status" required
+                class="{{ $inputClass }} {{ $errors->has('status') ? 'border-light-error' : 'border-light-outline' }}">
+                <option value="dibuka" @selected($status === 'dibuka')>Dibuka</option>
+                <option value="segera_ditutup" @selected($status === 'segera_ditutup')>Segera Ditutup</option>
+                <option value="ditutup" @selected($status === 'ditutup')>Ditutup</option>
+            </select>
+            @error('status') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
+
+        <label class="{{ $labelClass }}">
+            <span class="{{ $labelTextClass }}">Dipublikasikan pada (opsional)</span>
+            <input id="published_at" name="published_at" type="datetime-local" value="{{ $publishedAt }}"
+                class="{{ $inputClass }} tabular-nums {{ $errors->has('published_at') ? 'border-light-error' : 'border-light-outline' }}">
+            @error('published_at') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+        </label>
     </div>
 
-    <div>
-        <label for="year" class="mb-1 block text-sm font-bold">Tahun</label>
-        <input id="year" name="year" type="number" required min="2000" max="2100" value="{{ $year }}"
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-        @error('year') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
-    </div>
+    <label class="{{ $labelClass }}">
+        <span class="{{ $labelTextClass }}">Ringkasan Skema</span>
+        <textarea id="summary" name="summary" rows="4" maxlength="2000"
+            class="{{ $inputClass }} {{ $errors->has('summary') ? 'border-light-error' : 'border-light-outline' }}">{{ $summary }}</textarea>
+        @error('summary') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+    </label>
 
-    <div>
-        <label for="quota" class="mb-1 block text-sm font-bold">Kuota (opsional)</label>
-        <input id="quota" name="quota" type="number" min="0" value="{{ $quota }}"
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-        @error('quota') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
-    </div>
-
-    <div>
-        <label for="status" class="mb-1 block text-sm font-bold">Status</label>
-        <select id="status" name="status" required
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-            <option value="dibuka" @selected($status === 'dibuka')>Dibuka</option>
-            <option value="segera_ditutup" @selected($status === 'segera_ditutup')>Segera Ditutup</option>
-            <option value="ditutup" @selected($status === 'ditutup')>Ditutup</option>
-        </select>
-        @error('status') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
-    </div>
-
-    <div>
-        <label for="published_at" class="mb-1 block text-sm font-bold">Dipublikasikan pada (opsional)</label>
-        <input id="published_at" name="published_at" type="datetime-local" value="{{ $publishedAt }}"
-            class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-        @error('published_at') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
-    </div>
-</div>
-
-<div class="mt-6">
-    <label for="summary" class="mb-1 block text-sm font-bold">Ringkasan</label>
-    <textarea id="summary" name="summary" rows="4" maxlength="2000"
-        class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">{{ $summary }}</textarea>
-    @error('summary') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
-</div>
-
-<div class="mt-6">
-    <label for="thumbnail_url" class="mb-1 block text-sm font-bold">URL thumbnail (opsional)</label>
-    <input id="thumbnail_url" name="thumbnail_url" type="text" maxlength="2048" value="{{ $thumbnailUrl }}"
-        class="w-full rounded-lg border border-[#C2C7D1] bg-white px-3 py-2 text-sm focus:border-[#00355F] focus:outline-none">
-    @error('thumbnail_url') <p class="mt-1 text-sm text-[#BA1A1A]">{{ $message }}</p> @enderror
+    <label class="{{ $labelClass }}">
+        <span class="{{ $labelTextClass }}">URL Thumbnail (opsional)</span>
+        <input id="thumbnail_url" name="thumbnail_url" type="text" maxlength="2048" value="{{ $thumbnailUrl }}"
+            class="{{ $inputClass }} {{ $errors->has('thumbnail_url') ? 'border-light-error' : 'border-light-outline' }}">
+        @error('thumbnail_url') <p class="font-body text-body-md text-light-error">{{ $message }}</p> @enderror
+    </label>
 </div>
